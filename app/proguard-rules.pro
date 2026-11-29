@@ -1,0 +1,5 @@
+-keep class com.sys.assist.x7k2.AdSkipAccessibilityService { *; }
+-keep class com.sys.assist.x7k2.OverlayService { *; }
+-keep class com.sys.assist.x7k2.MainActivity { *; }
+-renamesourcefileattribute SourceFile
+-repackageclasses 'a'
