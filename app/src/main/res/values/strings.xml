@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">系统辅助服务</string>
+    <string name="acc_desc">辅助执行界面点击操作</string>
+</resources>
